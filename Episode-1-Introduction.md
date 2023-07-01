@@ -13,9 +13,10 @@ If you’re looking for rocket kit, you’ll love this channel. Please, keep wat
 
 ## 3. Contents
 The first episode is for   
-&nbsp;&nbsp;&nbsp;&nbsp; NASA SLA Moon reaching: Tsiolkovsky rocket equation  
-&nbsp;&nbsp;&nbsp;&nbsp; or  
-&nbsp;&nbsp;&nbsp;&nbsp; SpaceX Raptor engine control: Trust vector control equation    
+&emsp; Experience in space industry
+&emsp; Victor: Artemis 1 (simulation, schedule)
+&emsp; Cloud: Lockheed satellite and NASA radio finger print
+&emsp; (Tentative) Robert: lunar lander by SpaceX
 
 ## 4. Ask 
 If you liked this video, make sure to subscribe to our channel. Just click on the subscribe button below this video. 
@@ -27,3 +28,10 @@ Dr. Shum introduction
 A visual  
 An attention  
 A teaser for what’s coming up in episode 2  
+
+# Next episode
+Once a month with slide and simulation
+
+&nbsp;&nbsp;&nbsp;&nbsp; NASA SLA Moon reaching: Tsiolkovsky rocket equation  
+&nbsp;&nbsp;&nbsp;&nbsp; or  
+&nbsp;&nbsp;&nbsp;&nbsp; SpaceX Raptor engine control: Trust vector control equation    

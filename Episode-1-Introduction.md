@@ -13,10 +13,10 @@ If you’re looking for rocket kit, you’ll love this channel. Please, keep wat
 
 ## 3. Contents
 The first episode is for   
-&emsp; Experience in space industry
-&emsp; Victor: Artemis 1 (simulation, schedule)
-&emsp; Cloud: Lockheed satellite and NASA radio finger print
-&emsp; (Tentative) Robert: lunar lander by SpaceX
+&emsp; Experience in space industry  
+&emsp; Victor: Artemis 1 (simulation, schedule)  
+&emsp; Cloud: Lockheed satellite and NASA radio finger print  
+&emsp; (Tentative) Robert: lunar lander by SpaceX  
 
 ## 4. Ask 
 If you liked this video, make sure to subscribe to our channel. Just click on the subscribe button below this video. 

@@ -12,3 +12,5 @@ South Korea - latest launch
 Japan - latest launch  
 
 India - latest launch  
+
+In the lines of Sabine (physics, cosmology, tech, humor) , Markus (SpaceX, Nasa launches, etc. ), everyday astronaut (interviews with Elon etc.), Scott Manley (news on submarine, launch failure analyses). 

@@ -28,9 +28,12 @@ Dr. Shum introduction
 A visual  
 An attention  
 A teaser for what’s coming up in episode 2  
-Share video (MKV, MP4)
-Ping Chris Cunnington
-Check Google Hangout price
+Share video (MKV, MP4)   
+Ping Chris Cunnington   
+Check Google Hangout price  
+
+Dropbox Plus price (2 TB) $ 9.99  
+Da Vinci Studio monthly pay?    
 
 # Next episode
 Once a month with slide and simulation

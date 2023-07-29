@@ -28,6 +28,9 @@ Dr. Shum introduction
 A visual  
 An attention  
 A teaser for what’s coming up in episode 2  
+Share video (MKV, MP4)
+Ping Chris Cunnington
+Check Google Hangout price
 
 # Next episode
 Once a month with slide and simulation

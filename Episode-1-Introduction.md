@@ -24,20 +24,22 @@ If you liked this video, make sure to subscribe to our channel. Just click on th
 Also, if you want to see ready to use software, please head to [our GitHub page]() and hop on the newsletter. 
 
 # To do
-Dr. Shum introduction  
-A visual  
-An attention  
-A teaser for what’s coming up in episode 2  
-Share video (MKV, MP4)   
-Ping Chris Cunnington   
-Check Google Hangout price  
-Check Youtube link of Roocket Room 
-Share voice recording
+- [x] Dr. Shum introduction  
+- [ ] A visual  
+  &emsp; - [ ] Victor  
+  &emsp; - [x] Cloud    
+- [ ] An attention  
+- [x] A teaser for what’s coming up in episode 2  
+- [ ] Share video (MKV, MP4)   
+- [ ] Ping Chris Cunnington   
+- [ ] Check Google Hangout price  
+- [ ] Check YouTube link of Rocket Room 
+- [x] Share voice recording
 
-Dropbox Plus price (2 TB) $ 9.99  
-Da Vinci Studio monthly pay?    
-Invite Chris Cunnington 
-Buy circular light for video recording
+- [ ] Dropbox Plus price (2 TB) $ 9.99  
+- [ ] Da Vinci Studio monthly pay?    
+- [ ] Invite Chris Cunnington 
+- [ ] Buy circular light for video recording
 
 # Next episode
 Once a month with slide and simulation

@@ -37,6 +37,7 @@ Share voice recording
 Dropbox Plus price (2 TB) $ 9.99  
 Da Vinci Studio monthly pay?    
 Invite Chris Cunnington 
+Buy circular light for video recording
 
 # Next episode
 Once a month with slide and simulation

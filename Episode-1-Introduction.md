@@ -31,6 +31,7 @@ A teaser for what’s coming up in episode 2
 Share video (MKV, MP4)   
 Ping Chris Cunnington   
 Check Google Hangout price  
+Check Youtube link of Roocket Room 
 
 Dropbox Plus price (2 TB) $ 9.99  
 Da Vinci Studio monthly pay?    

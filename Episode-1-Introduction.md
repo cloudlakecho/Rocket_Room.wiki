@@ -25,9 +25,9 @@ Also, if you want to see ready to use software, please head to [our GitHub page]
 
 # To do
 - [x] Dr. Shum introduction  
-- [ ] A visual  
-  &emsp; - [ ] Victor - picture of Orion crew module, Star Base visit
-  &emsp; - [x] Cloud    
+- [ ] A visual    
+&emsp; - [ ] Victor - picture of Orion crew module, Star Base visit   
+&emsp; - [x] Cloud      
 - [x] An attention  
 - [x] A teaser for what’s coming up in episode 2  
 - [x] Share video (MKV, MP4)   

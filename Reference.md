@@ -11,8 +11,9 @@
 ### Software
 [Programming Throwdown](https://www.programmingthrowdown.com/)  
 [Learning Machine 101](https://www.learningmachines101.com/)  
-[Mini GPT 3](https://gist.github.com/cloudlakecho/beb2dd9756281ebfbee346b3a18cd268) - Transformer    
-[Generative AI for Art](https://github.com/Stability-AI/stablediffusion) - for animation  
+[Rocket Room](https://github.com/cloudlakecho/Rocket_Room/tree/dev) - development branch  
+  &emsp; [Mini GPT 3](https://gist.github.com/cloudlakecho/beb2dd9756281ebfbee346b3a18cd268) - Transformer    
+  &emsp; [Generative AI for Art](https://github.com/Stability-AI/stablediffusion) - for animation  
 
 ### Hardware
 

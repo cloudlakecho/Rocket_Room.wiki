@@ -1,21 +1,29 @@
+Chandranyann
+<ul>
+Rover <br>   
+Antenna from Australia, Spain  <br> 
+</ul>
 
-Stage 1 and 2 rocket engine   
-Rover   
-Moon soil character   
-Antenna from Australia, Spain 
-Power distribution system 
+LVM 3
+<ul> 
+Stage 1 and 2 rocket engine <br>   
+Power distribution system <br> 
+</ul>
 
 NASA
-Moon base structure and build design  
+<ul>
+Moon base structure and build design <br>  
+Moon water, drilling and SLS 2 and 3 would carry drill equipment <br> 
+SLS 2 from Apollo 8 <br>
+SLS up to 20 <br>  
+Lunar landing and communication consideration <br>
 
-Intuitive Machines landing and status  
-
-Moon water, drilling and SLS 2 and 3 would carry drill equipment 
-SLS 2 from Apollo 8 
-
-Intuitive Machines LDN antenna  
-
-Lunar landing and communication consideration
+Intuitive Machines LDN antenna <br>  
+Intuitive Machines landing and status <br>  
+Monkey Patch for switching to backup communication <br>
+</ul> 
 
 Israel
-moon lander: volatile memory not able to reboot
+<ul>
+moon lander: volatile memory not able to reboot <br>
+</ul> 

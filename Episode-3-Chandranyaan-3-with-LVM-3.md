@@ -27,3 +27,15 @@ Israel
 <ul>
 moon lander: volatile memory not able to reboot <br>
 </ul> 
+
+
+# To do
+- [ ] Newsletter - one page three difficulty version
+- [ ] Video or diagram
+- [ ] Equation
+- [ ] Computer code   
+- [ ] An attention  
+- [ ] A teaser for what’s coming up in episode 4  
+
+# Next episode
+Once a month with slide and simulation

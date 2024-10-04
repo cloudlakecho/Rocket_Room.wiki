@@ -27,7 +27,7 @@ Episode 6 - SpaceX - Starship Super Heavy booster
 Episode 7 - North Korea Super-Large rocket: [KN-25](https://missilethreat.csis.org/missile/kn-25/) ([North Korea launch on September 17] 
  (https://apnews.com/article/north-korea-ballistic-missile-tensions-af75c31d24dc53b0ae0db7260458563b))  
 Episode 8 - Taiwan latest launch  
-Episode 9 - North Korea Taepodon 2 (Unha 3)[https://missilethreat.csis.org/missile/taepodong-2/]   
+Episode 9 - North Korea Taepodon 2 [Unha 3](https://missilethreat.csis.org/missile/taepodong-2/)   
 Episode 10 - Space Shuttle solid booster (episode 10 special) 
 
 Episode 11 - North Korea hypersonic missile [Hwasong-16](https://www.airuniversity.af.edu/JIPA/Display/Article/2743541/)   

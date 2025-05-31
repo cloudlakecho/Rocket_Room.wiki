@@ -34,7 +34,7 @@ Episode 11 - North Korea hypersonic missile [Hwasong-16](https://www.airuniversi
 Episode 12 - NASA and Air Force  
   &emsp; Guest: Robert Adamis?   
 Episode 13 - none  
-Episode 14  
+Episode 14 - landing pad on Moon
 Episode 15  
 
 Episode 16 - Rogue Space Systems   

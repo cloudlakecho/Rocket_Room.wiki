@@ -8,7 +8,7 @@ Physics
   Godela       
   PhysicsNeMo - Nvidia   
   Sora - OpenAI closed source   
-  Hamiltonian Neural Network - 2019     
+  [Hamiltonian Neural Network](https://github.com/greydanus/hamiltonian-nn) - OpenAI Gym needed 2019     
   NeuroAnimator - Geoffrey Hinton 1998  
 
   </ul> 
